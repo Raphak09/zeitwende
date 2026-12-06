@@ -1,0 +1,29 @@
+:root{--bg:#111317;--panel:#1A1D22;--linie:#2A2F36;--text:#E4E8EC;--text2:#9AA3AD;--cyan:#22D3EE;--grau:#6E7781}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;color:var(--text);font:400 17px/1.65 -apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Inter,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--cyan);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:2px}
+.kopf,.fuss,main{max-width:760px;margin:0 auto;padding:0 24px}
+.kopf{display:flex;justify-content:space-between;align-items:center;padding-top:28px;padding-bottom:28px;border-bottom:1px solid var(--linie)}
+.marke{font-weight:800;letter-spacing:.18em;font-size:15px;color:var(--text);text-decoration:none}
+.marke span{color:var(--cyan)}
+nav a{color:var(--text2);text-decoration:none;font-size:14px;margin-left:20px}
+nav a:hover,nav a[aria-current]{color:var(--text)}
+main{padding-top:64px;padding-bottom:80px}
+h1{font-weight:800;font-size:clamp(34px,6vw,54px);line-height:1.1;letter-spacing:-.02em;margin:0 0 20px}
+h1 em{font-style:normal;color:var(--cyan)}
+h2{font-weight:700;font-size:21px;margin:44px 0 10px}
+h3{font-weight:700;font-size:17px;margin:28px 0 6px}
+p,li{color:var(--text2)}
+strong{color:var(--text);font-weight:600}
+.lead{font-size:20px;color:var(--text)}
+.karte{background:var(--panel);border:1px solid var(--linie);border-radius:14px;padding:24px 26px;margin:28px 0}
+.knopf{display:inline-block;margin-top:8px;padding:12px 22px;border-radius:999px;background:var(--cyan);color:#06121A;font-weight:700;text-decoration:none}
+.fragen{list-style:none;padding:0;counter-reset:f}
+.fragen li{counter-increment:f;padding:10px 0 10px 44px;position:relative;border-top:1px solid var(--linie)}
+.fragen li::before{content:counter(f);position:absolute;left:0;top:10px;width:28px;height:28px;border-radius:50%;border:1px solid var(--cyan);color:var(--cyan);font-size:13px;display:grid;place-items:center}
+.klein{font-size:14px;color:var(--grau)}
+.fuss{border-top:1px solid var(--linie);padding-top:24px;padding-bottom:40px;font-size:14px;color:var(--grau);display:flex;gap:20px;flex-wrap:wrap}
+.fuss a{color:var(--text2);text-decoration:none}
+@media (max-width:560px){.kopf{flex-direction:column;align-items:flex-start;gap:12px}nav a{margin:0 18px 0 0}main{padding-top:40px}}
